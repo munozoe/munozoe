@@ -24,7 +24,7 @@ El código de estos proyectos es privado. Con gusto explico su arquitectura en u
 
 ## Formación
 
-Maestría en Ingeniería de Inteligencia Artificial, Universidad Tecnológica de Pereira (en curso). Tesis en desarrollo: inteligencia artificial explicable para la priorización de alertas AML en Bitcoin.
+Maestría en Ingeniería en Inteligencia Artificial, Universidad Tecnológica de Pereira (en curso; antes Ingeniería de Sistemas y Computación). Tesis en desarrollo: inteligencia artificial explicable para la priorización de alertas AML en Bitcoin.
 
 ## Contacto
 
