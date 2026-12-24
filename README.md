@@ -28,4 +28,4 @@ Maestría en Ingeniería en Inteligencia Artificial, Universidad Tecnológica de
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/oscarmunozmorales) · oemunoz.msc@gmail.com · Medellín, Colombia
+[LinkedIn](https://www.linkedin.com/in/oemunozm) · oemunoz.msc@gmail.com · Medellín, Colombia
